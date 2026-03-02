@@ -1,0 +1,205 @@
+Manual de Sinistros
+TOTAL EXPRESS
+2025
+
+Introdução
+A TOTAL EXPRESS, reconhecida no mercado de transporte de bens por sua qualidade e excelência aos serviços prestados, conquistados ao longo de mais de 02 décadas, preocupada com a satisfação de seus clientes e fortalecimento de seus negócios, possui equipe própria e altamente especializada para prevenir quaisquer eventos que impeçam a entrega das encomendas no nível de qualidade esperado.
+Atuamos com equipes especializadas, tecnologias de ponta e torres de controles focadas na identificação de desvios, investigações e pronta atuação para reduzir cada vez mais os riscos da nossa cadeia. Temos ainda uma Gerenciadora de Riscos própria com resultados excepcionais nos últimos anos, adotando um Programa de Gerencialmento de Risco com as melhores práticas do mercado.
+Tudo isso tem levado à Total Express a ser reconhecida como referência na sua gestão de riscos e ter índices de perdas ainda melhores ano a ano.
+Porém, infelizmente é inerente ao nosso tipo de operação que problemas (aqui tratados como Sinistros) ocorram e, sendo assim, nos preocupamos em sermos transparentes quanto às regras que regem as tratativas destas eventualidades.
+Para darmos tal transparência serão apresentadas nas próximas seções tais regras e como são classificados e tratados cada evento, quando ocorrerem.
+Importante: As regras constantes neste documento são exclusivas para os produtos:
+
+Total Standard
+Total Expresso
+Total Shipping
+Total Retira
+Total Repost
+Total Hoje
+
+1. Características dos serviços realizados
+O transporte de bens se dá diante das etapas de coleta, transferência e entrega ao consumidor, podendo ocorrer através de diferentes modais, como rodoviário, aéreo e fluvial. Os bens serão roteirizados e consolidados em sacas, gaiolas e pallets, os quais receberão etiquetas de identificação (AwB) para rastreabilidade até sua entrega.
+2. Tipos de sinistros
+Primeiramente é importante diferenciarmos os tipos de Sinistros que consideramos, sendo suas regras específicas detalhadas nas seções seguintes:
+
+Roubos – bens subtraídos mediante violência ou grave ameaça, cujo registro se dará obrigatoriamente através da lavratura de Boletim de Ocorrência.
+Avarias – produtos danificados, desde que, a embalagem esteja em conformidade com as regras estabelecida de transporte pela TOTAL EXPRESS.
+Extravio – coleta da TOTAL EXPRESS, contudo, sem a efetiva entrega ao destinatário.
+
+3. Roubos
+Em casos de roubos de encomendas ocorridos em quaisquer etapas da nossa cadeia, seja em veículos ou em estabelecimentos da TOTAL EXPRESS, o mesmo será prontamente comunicado ao EMBARCADOR de forma a dar ciência de que a entrega não poderá ser realizada.
+A comunicação do evento se dará pela inserção do status ROUBO no rastreio da encomenda e imediatamente será inserida para ressarcimento, em conformidade com as regras estabelecidas na seção 6. RESSARCIMENTO. Sendo assim, não é exigida qualquer ação do Embarcador para que seja classificado o Sinistro ou realizado seu ressarcimento.
+Observação. Para os casos em que houver um sinistro em veículo de transporte (roubo parcial, tombamento, saques) em que a carga foi subtraída parcialmente, as encomendas serão comunicadas por meio do status de “Situação de Risco / Em processo de investigação” até a finalização da análise da carga. Havendo possibilidade a carga seguirá normalmente até sua entrega ou poderá ser solicitada sua devolução.
+4. Avarias
+Como informado as Avarias são danos aos produtos transportados que inviabilizem a entrega ou futura comercialização por parte do EMBARCADOR. Devido a pluralidade de tipos de produtos que realizamos as entregas e para evitar que tais ocorrências aconteçam a TOTAL EXPRESS possui requisitos mínimos que indicamos em que tais encomendas sejam disponibilizadas, conforme abaixo:
+Regras de Embalagens
+
+Os produtos deverão ser enviados em embalagens secundárias/terciárias (embalagens de proteção em que são inseridos os produtos em suas embalagens primárias) com gramatura e acomodações adequadas. Produtos enviados em embalagens primárias possuem maior risco de arranhões, rasgos e furos, portanto devem ser evitados. Caso o embarcador opte por enviar em embalagens primárias, somente serão consideradas avariados, ocorrências que tenham danificado o produto em seu conteúdo.
+As embalagens secundárias e terciárias deverão possuir gramatura de 6mm à 7mm de Papelão rígido com paredes duplas que possui resistência à compressão e capacidade de absorção de impactos. Embalagens fora desse padrão tendem a ceder à pressões ou rasgarem facilmente, o que coloca em risco o produto a ser entregue. No caso de produtos frágeis como vidros, cerâmicas, bebidas e etc, é OBRIGATÓRIA a utilização de pictogramas que indiquem a fragilidade dos produtos. Isto é fundamental para reduzir o risco não somente de avarias como também de acidentes. Da mesma forma, caso a embalagem não atenda a tal requisito SOMENTE serão ressarcidas avarias que tenham causado dano ao produto e não às suas embalagens primárias.
+Todos os produtos deverão ser embalados individualmente e todo o interior deverá contar com material de proteção (plástico bolha, divisórias, flocos de isopor, papel, almofada de ar, etc) preenchendo todo o interior da embalagem. Sem estes tipo de proteção o risco de movimentação interna do produto e consequente quebra do mesmo aumenta significativamente. Nestes casos, quando identificada a quebra motivada por esta fragilidade o produto NÃO será ressarcido.
+A utilização de envelopes plásticos (Flyers) são permitidos apenas para produtos do tipo vestuário, que possuem maior maleabilidade e portanto menor risco de avaria no transporte. Para outros tipos de produtos enviados em flyer o ressarcimento estará condicionado a avaria no produto interno, condicionado as mesmas regras quando uso de embalagens primárias. NÃO haverá ressarcimento em caso de avarias de equipamentos eletrônicos como celulares, itens de informática, tablets e videogames enviados somente com flyers.
+Para produtos de maior fragilidade (bebidas, vidros, ceramicas, etc) é indicado aos clientes que realizem a HOMOLOGAÇÃO DE EMBALAGENS visando garantir uma validação técnica da TOTAL EXPRESS quanto ao atendimento dos requisitos mínimos destacados. A homologação da embalagem assegura o ressarcimento em caso de Avarias caso seja mantido o padrão no momento do envio e poderá ser solicitado junto ao representante comercial.
+Para produtos com consistência líquida ou cremosas como produtos de limpeza, higiene, perfumes, cosméticos e etc, é OBRIGATÓRIO a utilização de proteções contra vazamentos, especialmente nas tampas. O não uso de equipamentos de proteção poderá gerar vazamentos no momento do manuseio ou transporte das cargas afetando não somente o produto com vazamento, mas ainda demais produtos nas caixas e ainda outros pacotes próximos. A não utilização destes equipamentos para produtos deste perfil acarretará no NÃO ressarcimento da encomenda.
+
+Identificação da Avaria
+Em casos em que for identificada algum tipo de ocorrência de possível avaria com a encomenda, a TOTAL EXPRESS irá comunicar o embarcador descrevendo, com eventuais registros fotográficos, a ocorrência e solicitando sua análise para a continuação de entrega, reembalagem da encomenda ou sua devolução. Esta comunicação será realizada por meio de status específico (“Embalagem em Análise”), que poderá ser visualizado no Total Conecta.
+Caso a identificação da mesma seja realizada pelo próprio embarcador no momento da devolução, com consequente recusa da mesma, também seguirá por uma análise pela TOTAL EXPRESS.
+Serão avaliados os critérios das “Regras de Embalagens” apresentadas anteriormente e, caso não estejam nos padrões apresentados poderão ser recusados os ressarcimentos.
+A partir da RECLAMAÇÃO DE SINISTRO o histórico da encomenda será analisado e sempre em que for comprovada responsabilidade da TOTAL EXPRESS, e as encomendas estiverem seguindo os padrões de embalagens apresentados, a encomenda será classificada como “AVARIA” e consequentemente seguirá para processo de ressarcimento, conforme apresentado na seção 6. RESSARCIMENTO.
+IMPORTANTE: Visto que a TOTAL EXPRESS não tem acesso aos conteúdos que constam nas embalagens entregues pelos embarcadores, caso sejam identificados produtos avariados em embalagens sem quaisquer sinais de dano ou violação, as mesmas NÃO serão ressarcidas. Esta recusa se dá pelo fato do produto já ter sido expedido com as avarias ou ainda por terem avariado pela falta de acomodação apropriada na embalagem.
+IMPORTANTE 2: Encomendas cuja quebra inviabilize a sua efetiva devolução, seja por vazamento ou por oferecer risco de acidente (vidros, cerâmicas, outros produtos cortantes) serão descartadas na identificação da avaria. Caso seja evidenciado que não foram cumpridos os requisitos necessários que viabilizem a segurança dos produtos, os mesmos serão atualizados com status de “ENCOMENDA DESCARTADA” e não haverá ressarcimento.
+5. Extravios
+Extravios são encomendas que, após estarem em posse da TOTAL EXPRESS, não são efetivamente entregues ou devolvidas. Para que encomendas sejam consideradas extraviadas as mesmas devem não apresentar movimentação sistêmica (alteração de status) e/ou não terem justificativas razoáveis pela TOTAL EXPRESS.
+Visto que as etapas de COLETA, TRANSFERÊNCIA, ENTREGA e DEVOLUÇÃO, possuem dinâmicas específicas, consequentemente as mesmas possuem tratativas e regras diferentes, conforme serão apresentadas nas seções a seguir.
+É importante também que, somente serão considerados Extravios e consequentemente realizados seus devidos ressarcimentos, caso haja efetivamente uma formalização de reclamação de extravio de encomendas por parte do Embarcador, seguindo os fluxos de comunicação oficiais da TOTAL EXPRESS.
+Após realizada a reclamação, a TOTAL EXPRESS terá o prazo de 3 dias úteis para retorno, seja com justificativas visto sua paralização quanto com a sua devida classificação como extraviada.
+Todos os Extravios, somente serão considerados, a partir da sua devida classificação, por meio da mudança de status para “EXTRAVIO”.
+5.1. Extravio de Coleta
+Encomendas que forem evidenciada a coleta por parte da Total Express e seus parceiros e, posteriormente, não houver processamento em um prazo de até 2 dias úteis, poderão ser reclamadas como extraviadas.
+Para maior segurança e controle a TOTAL EXPRESS realiza o processo de coleta com o registro eletrônico dos pedidos que estão sendo coletados utilizando equipamentos de leitura chamados coletores. Por meio desse processo são gerados romaneios eletrônicos a serem validados pelos embarcadores. A listagem registrada nos romaneios digitais são considerados como registros oficiais dos itens coletados.
+Caso haja alguma dificuldade sistemica ou operacional que impeça a realização da coleta bipada, o romaneio físico será considerado o registro oficial.
+Em resumo, são consideradas evidências de coleta:
+
+Romaneio eletrônico realizado por bipagem via coletor, realizado pelo motorista ou ajudante da Total Express ou empresa parceira;
+
+Caso o embarcador entenda que algum pedido foi entregue à TOTAL EXPRESS e não houve movimentação posterior deverá ser enviado um romaneio de coleta constando o pedido reclamado. O documento deve ser apresentado sem rasuras, somente o motorista está autorizado a realizar preenchimento a caneta e deverá conter as seguintes informações:
+
+Total Express como Transportadora;
+Nome, RG ou CPF e Assinatura do responsável pela Coleta;
+Placa do veículo responsável pela coleta (não aplicável para operações em Postos Avançados)
+
+NÃO serão considerados EXTRAVIOS os casos em que:
+
+Houver assinatura de romaneio eletrônico da coleta relacionada ao romaneio enviado;
+Houver registro de coleta bipada eletronicamente em quantidade igual ou superior ao romaneio enviado, caracterizando inversão de pedido por parte da expedição do cliente;
+Não houver histórico de envio de arquivo de processamento para a encomenda reclamada.
+Não for autorizado pelo embarcador a realização da coleta de forma eletrônica, por meio de coletor digital.
+
+SERÃO considerados EXTRAVIOS os casos em que:
+
+Houver registro de bipagem de coleta para o pedido reclamado, sem posterior movimentação sistêmica;
+Não houver registro de coleta realizada eletronicamente ou a quantidade bipada for inferior a quantidade assinada no romaneio (sem qualquer tipo de ressalva no romaneio)
+
+IMPORTANTE: é OBRIGATÓRIO o envio de arquivo de processamento pelo embarcador de forma a viabilizar a movimentação sistêmica da encomenda até seu destino final. Caso o arquivo de processamento não seja encaminhado à TOTAL EXPRESS em um prazo de 10 dias corridos da data de registro da coleta, qualquer cobrança de extravio será desconsiderada e o ressarcimento será considerado IMPROCEDENTE.
+Para coletas realizadas dentro das operações dos clientes embarcadores por meio de Postos Avançados (PA) também é obrigatório o envio do(s) romaneio(s) do dia, para que possa ser comparado com o arquivo de coleta ou do processamento realizado pelo PA na data da coleta. Assim, será possível verificar alguma possível inversão na expedição entre o pedido reclamado e outro pedido.
+Portanto, sendo identificado pelo Embarcador que bens entregues para a TOTAL EXPRESS não tiveram processamento e havendo as evidências em conformidade às regras estabelecidas, deverá o mesmo realizar uma RECLAMAÇÃO DE EXTRAVIO.
+Somente a partir desta formalização será realizada a análise e tratativa pela TOTAL EXPRESS, em que, sendo devido, a encomenda será classificada como “Extravio” e consequentemente incluída para ressarcimento.
+5.2. Extravio de Transferência e Last Mile
+A partir do processamento das encomendas coletadas se inicia o processo de transferência (envio para a base de entrega) até a base de Last Mile (etapa final de entrega ao cliente). Neste processo, são registrados diferentes mudanças de status, que garantem o rastreamento das encomendas.
+Devido à nossa abrangência nacional com grande variabilidade de deslocamento geográfico, a movimentação sistêmica entre etapas podem ter uma variação grande dependendo do local de coleta e entrega. Visto que esta variabilidade reflete em nossos prazos de SLA comprometidos com nossos clientes, os prazos de tolerância para reclamação de sinistro variam conforme prazo de SLA, conforme descrito a seguir.
+Com isso, são considerados passíveis de RECLAMAÇÃO DE EXTRAVIO DE TRANSFERÊNCIA E LAST MILE as encomendas que encontram-se fora do prazo de entrega e sem movimentação sistêmica prazo considerado de tolerância e não houver fator externo ou problemas operacionais do embarcador que impeça sua movimentação.
+Como PRAZOS DE TOLERÂNCIA para transferência temos o seguinte:
+
+Rotas Locais (LOC): 2 dias úteis
+Rotas Interior 1 (INT1): 3 dias úteis
+Rotas Interior 2 (INT2): 5 dias úteis
+
+A partir deste prazo o embarcador poderá abrir uma RECLAMAÇÃO DE EXTRAVIO, que será analisado em um prazo de até 3 dias úteis. Caso a TOTAL EXPRESS não forneça resposta quanto a localização da encomenda neste prazo a mesma será considerada extraviada.
+IMPORTANTE: Em casos de eventos excepcionais que dificultem ou inviabilizem o transporte em âmbito regional ou nacional, os prazos de tolerância passam a ser suspensos, sendo utilizados novos prazos acordados, dentro dos limites da razoabilidade.
+IMPORTANTE 2: Caso haja algum impedimento da movimentação da encomenda motivada por restrições de agentes públicos (Postos Fiscais, Bloqueios ou Retenções da Receita Federal) os prazos de tolerância não serão aplicáveis.
+Após a comunicação dos bloqueios fiscais ao embarcador o mesmo terá o prazo de 30 dias corridos para intermediação com os órgãos competentes para liberação e movimentação da carga. Após esse prazo, a TOTAL EXPRESS seguirá cumprindo as exigências de guarda dos órgãos públicos, porém o ressarcimento das encomendas não será mais passível de cobrança.
+5.3. Extravios de Entrega
+A entrega das encomendas é acompanhada pelo sistema de rastreamento, que atualiza o status de cada etapa. O prazo de entrega será informado no Total Conecta assim que a encomenda for recebida no HUB da Total Express e processada, permitindo o acompanhamento.
+No momento da entrega, é indispensável que o destinatário ou recebedor:
+
+Verifique o produto: Inspecione a embalagem e o conteúdo para identificar possíveis divergências ou avarias. Caso identifique algum problema, recuse a entrega e não assine o comprovante.
+Confirme a entrega: Se não houver irregularidades, o destinatário deve assinar o comprovante com o nome completo (assinaturas por rubrica não serão aceitas) e informar o número do documento de identificação.
+
+Se o destinatário estiver ausente, qualquer pessoa presente no local, que se identificar e cumprir os procedimentos acima, será considerada como recebedora autorizada. Essa regra assegura o controle e a rastreabilidade do processo de entrega.
+São considerados extravios de entregas quando a TOTAL EXPRESS realiza a comunicação de que a entrega contratada foi realizada, porém em caso de reclamação, não sejam apresentados comprovantes satisfatórios de entrega.
+A comprovação da entrega será realizada através da apresentação dos seguintes componentes, de forma individual ou combinada, de acordo com as características do serviço contratado e da região de destino:
+
+Assinatura digital (POD - proof of delivery) ou física do recebedor;
+Gravação telefônica com a confirmação do recebedor;
+Código ou senha de confirmação de entrega, quando aplicável;
+Dados de geolocalização do local de entrega;
+Fotografia ou vídeo do local de entrega.
+
+IMPORTANTE: Para os casos de redespacho Correios, as regras específicas, incluindo o processo de entrega, constam na seção 5.11 Extravio Correios.
+5.4. Acareação
+Caso o embarcador verifique alguma irregularidade no processo de entrega poderá ser realizada reclamação via ticket via Total Conecta, desde que, ocorridas em até 15 dias corridos após a data de baixa de “Entrega realizada”.
+Se cumpridos os requisitos e prazos exigidos, a TOTAL EXPRESS iniciará um processo de acareação no local de entrega para levantamento de informações. Será retornado então ao embarcador um formulário de acareação assinado por um representante da TOTAL EXPRESS juntamente ao cliente ou responsável pelo recebimento da encomenda no local.
+A acareação também poderá ser realizada remotamente em contato direto com o cliente, caso o mesmo confirme a entrega, pelo setor de Experiência do Cliente (CX), ao qual anexará a gravação da ligação como evidência. Para a realização da acareação por telefone é necessário que o EMBARCADOR informe o número de contato.
+É considerada uma ficha de acareação oficial o documento que apresenta assinatura com data e hora devidamente legíveis.
+Caso o destinatário se recuse a assinar o comprovante, a entrega será registrada no sistema com a observação da recusa.
+Nessas situações, será considerada improcedente qualquer contestação relacionada à acareação.
+Em caso de dúvidas, o acionamento deve ser feito no Total Conecta por meio de ticket, sendo este o canal oficial para esclarecimentos e acompanhamento do processo.
+Caso o cliente esteja reclamando de uma possível troca de produtos é obrigatório o envio de fotos da etiqueta e da nota fiscal do produto para uma análise de possível troca de etiquetas. Caso seja confirmado a TOTAL EXPRESS fará a logística reversa (coleta dos produtos entregues erroneamente e posterior devolução), com o prazo para a retirada a ser informado no sistema Total Conecta.
+IMPORTANTE: Casos em que a entrega for efetivada por meio de Código de Confirmação de Entrega* a solicitação de acareação será considerada improcedente.
+Código de Confirmação de Entrega é uma senha única aleatória enviada ao cliente eletronicamente ao qual a entrega é realizada somente se informada ao entregador. Visto ser um código de posse somente do recebedor é compreendido como prova da efetivação da entrega.
+Os prazos para realização da acareação são os seguintes (a partir do dia seguinte da solicitação):
+
+Rotas Locais (LOC): 2 dias úteis
+Rotas Interior 1 (INT1): 3 dias úteis
+Rotas Interior 2 (INT2): 5 dias úteis
+
+O retorno da acareação será repassado no ticket Total Conecta. E o prazo para contestação da acareação realizada é de até 5 (cinco) dias corridos a partir da data de retorno.
+Este procedimento é indispensável para garantir a análise adequada e a continuidade do processo, conforme os prazos estabelecidos.
+IMPORTANTE: Caso seja identificado no processo de acareação que a reclamação da entrega não tenha relação com o processo de entrega em si e sim com alguma falha operacional do embarcador (produto errado, itens faltando, etc) o ressarcimento passa a não ser válido, mesmo que o prazo da acareação não tenha sido atendido.
+5.5. Reversão de entrega
+Caso durante o processo posterior à baixa de ENTREGA REALIZADA seja identificada que houve uma falha processual ou sistêmica em que a entrega foi informada incorretamente, a mesma terá seu status de entrega revertido e uma nova tentativa de entrega será realizada. O EMBARCADOR será comunicado da reversão da entrega e da programação da nova entrega.
+O prazo máximo para uma reversão de entrega é de até 4 dias úteis.
+5.6. Bloqueio de Entrega
+Caso seja necessário bloquear a entrega, a solicitação deve ser feita via ticket antes da saída para entrega, que ocorre a partir dos status de “EM ROTA”, PROCESSO DE ENTREGA” OU TRANSFERÊNCIA SECUNDÁRIA no Total Conecta.
+Após esse status, o bloqueio não pode ser garantido, e, portanto, não será possível a cobrança por extravio.
+Caso o EMBARCADOR deseje, a TOTAL EXPRESS oferece a possibilidade de coletar novamente o item entregue e seguir com sua devolução posteriormente.
+5.7. Não conformidade
+Para casos de insucesso de entrega, será comunicado a NÃO CONFORMIDADE, status que representará o tipo de problema que causou o impedimento da realização da entrega.
+Algumas NÃO CONFORMIDADES são relacionadas a falta de informações ou dependem de ações do próprio EMBARCADOR. Caso estas ações não sejam realizadas em um prazo de 10 (dez) dias corridos, ou tenha ocorrido pelo menos 3 tentativas de entregas, a encomenda será direcionada para devolução ou em processo de redespacho (para clientes com esta função habilitada).
+Poderão ser reclamadas como EXTRAVIADAS somente se houver pelo 5 dias úteis a partir da devolutiva do EMBARCADOR com a ação necessária para o prosseguimento da entrega.
+5.8. Extravios de Devolução
+A etapa de devolução inicia após solicitação do embarcador, insucesso na entrega ou quaisquer motivos que impossibilitem o prosseguimento da entrega e seja necessário seu retorno ao cliente.
+Serão considerados extravios de devolução caso a TOTAL EXPRESS não consiga atender o prazo de agendamento, a ser contado a partir do primeiro status de devolução enviado pela TOTAL EXPRESS (mais comumente sendo AGUARDANDO FREQUENCIA DE DEVOLUÇÃO).
+O prazo para devolução padrão é PRAZO DE ENTREGA + 10 DIAS ÚTEIS.
+Os prazos de devolução contabilizam até a solicitação do agendamento da devolução (quando aplicável), visto que este é um requisito para alguns EMBARCADORES e a efetivação somente pode ser concluída após o agendamento concluído.
+Para devoluções com baixa volumetria envolvendo lojas (Shipping from Store) ou Sellers as devoluções poderão ser realizadas no modelo de entrega (Last Mile). Nestes casos as comprovações de devolução serão as mesmas de entrega (conforme etapa de entrega, descrita acima).
+IMPORTANTE: Para períodos de evento com alta volumetria (BLACK FRIDAY, por exemplo) os prazos poderão ser estendidos em mais 15 dias para adequação às limitações de capacidade tanto da TOTAL EXPRESS, quanto dos EMBARCADORES.
+Após a conclusão da devolução a TOTAL EXPRESS irá armazenar o romaneio físico ou digital comprovando a realização da devolução e enviará via alteração de status que a encomenda foi devolvida (Status de Devolvido ao Remetente no Total Conecta).
+Caso identifique alguma divergência, o EMBARCADOR tem o prazo de até 30 dias corridos para realizar uma CONTESTAÇÃO DE DEVOLUÇÃO apresentando os pedidos que não identificou. A TOTAL EXPRESS tem então o prazo de 10 dias úteis para fornecer o comprovante de devolução devidamente assinado.
+IMPORTANTE: Caso o EMBARCADOR aceite e receba a devolução dos pedidos, os mesmos não poderão mais ser cobrados ressarcimentos, mesmo havendo alguma discordância do prazo da devolução.
+IMPORTANTE 2: Caso a encomenda seja disponibilizada para agendamento e não tenha havido resposta por parte do EMBARCADOR em um prazo de até 30 dias corridos a mesma não poderá ser reclamada como extravio e a mesma será encerrada.
+5.9. Reclamação de Extravio
+Conforme já apresentado, sempre que atender às regras já estabelecidas, o embarcador poderá formalizar uma RECLAMAÇÃO DE EXTRAVIO via ticket no Total Conecta, requisito obrigatório para que seja analisado e se procedente seja realizado a classificação de extravio e seu ressarcimento.
+As reclamações de extravio deverão ser realizadas via ticket pelo sistema Total Conecta junto ao setor de Experiência do Cliente (CX). As mesmas serão analisadas e terão seu retorno em um prazo de até 3 dias úteis.
+Sendo concluída a procedência e atendendo aos requisitos a encomenda o Sinistro será reconhecido e iniciará o processo de RESSARCIMENTO. Para a confirmação do sinistro reconhecido poderá ser verificado no Portal Conecta o status de EXTRAVIO, AVARIA, ROUBO ou SINISTRO POR ERRO OPERACIONAL.
+IMPORTANTE: As reclamações de extravio deverão ser realizadas em até 90 dias corridos da última movimentação sistêmica comunicada via sistema Total Conecta. Após este prazo a encomenda será considerada finalizada e solicitações de extravio não serão acatadas.
+5.10. Reversão de Extravio
+Visto os curtos prazos envolvidos na análise e classificações de extravios, as encomendas podem ser encontradas logo após serem extraviadas.
+Caso a encomenda seja identificada em um prazo de até 20 dias corridos, o embarcador será informado e a encomenda será automaticamente colocada no processo de devolução. Caso o embarcador opte pela entrega da encomenda, será analisado pela TOTAL EXPRESS sua viabilidade, que seguirá, se possível.
+Estando dentro do prazo limite de 20 dias corridos, a reversão do status de extravio será realizado automaticamente e consequentemente, passará a não constar como devido ao ressarcimento. A encomenda então passará para o status referente à nova etapa, seja de devolução, transferência ou entrega, em conformidade ao solicitado pelo embarcador.
+5.11. Extravio Correios
+Para as encomendas em que o serviço contratado seja de redespacho junto aos Correios as regras possuem particularidades a partir da entrega das encomendas ao Correios. Para falta de movimentação serão considerados apenas casos que possuam mais de 10 (dez) dias corridos sem movimentação.
+Para entregas, após a abertura de ticket no Total Conecta não será realizada a acareação, visto não estar incluso na contratação deste serviço. Nesses casos, será iniciado o processo de Pedido de Informação (PI) junto aos Correios com o prazo de 10 (dez) dias corridos para retorno em ticket no Total Conecta. Será considerado extravio apenas se o Correios não for capaz de fornecer as informações referente a entrega.
+O prazo máximo para contestação de entrega dos correios é de 30 (trinta) dias corridos após a data estimada ou a confirmação da entrega.
+Para os casos em que a entrega for disponibilizada em agência para retirada (status DISPONÍVEL PARA RETIRADA) o processo é considerado encerrado. Visto que a retirada na agência poderá ser realizada somente com o código de postagem recebido pelo destinatário, não será aceito contestação deste tipo de entrega.
+IMPORTANTE: Trabalhamos em conformidade com os processos estabelecidos pelos Correios, assegurando que toda e qualquer alteração seja devidamente comunicada.
+6. Ressarcimento
+A partir da confirmação por parte da TOTAL EXPRESS, por meio da classificação dos status Extravio, Avaria ou Roubo, a encomenda passará a estar elegível ao processo de ressarcimento, porém existem regras específicas neste processo, a serem apresentados a seguir.
+
+O ressarcimento está condicionado a cobertura de seguro contratada pelo embarcador por meio do pagamento do “Ad Valorem” a parte do valor de frete.
+O valor de ressarcimento ao embarcador será declarado e averbado através do XML, ou seja, o valor cadastrado no sistema ICS.
+O valor declarado (via XML) deve ser igual ao constante em Nota Fiscal/Declaração de Conteúdo e não será ressarcido quando divergente.
+O embarcador será ressarcido apenas se estiver adimplente. Em caso de inadimplência o pagamento ficará bloqueado até que o mesmo seja solucionado. Não são permitidos encontro de contas entre Sinistros e faturas em aberto, exceto se previamente acordado entre as partes.
+Aos casos de notas fiscais de brindes, em que o valor não é apresentado ou consta como zerado, será imprescindível o envio de documento que comprove sua averbação, como Nota Fiscal/Declaração de Conteúdo fiscal de compra.
+Exclui-se da base de ressarcimento, quaisquer valores descritos na Nota Fiscal/Declaração de Conteúdo como despesas acessórias, frete, embalagem e impostos.
+O reembolso dos valores será realizado através de transferência bancária para conta bancária de titularidade do embarcador.
+
+
+Para pedidos com volumes diversos (múltiplas), caso o Sinistro ocorra em apenas parte dos volumes, o ressarcimento será realizado apenas referente ao valor dos produtos nos volumes sinistrados, sendo os demais produtos entregues ou devolvidos.
+Por não ser possível identificar que produtos constam em cada pedido o valor do ressarcimento será o valor total da Nota Fiscal dividido pela quantidade de volumes (múltiplas), multiplicado pela quantidade de pedidos sinistrados.
+
+EXEMPLO: Nota Fiscal de R$1.000,00 - Possui 10 Volumes (AWBs), onde apenas 2 foram extraviados. Neste caso, cada AWB vale R$100,00 e seria ressarcido o valor de R$ 200,00.
+IMPORTANTE: O ressarcimento ocorrerá somente para as encomendas (AWBs) que estiverem com o status de Sinistro no Total Conecta. Caso seja realizado o estorno ou o reenvio da encomenda para o destinatário sem atualização de extravio, avaria, roubo ou erro operacional no sistema do Total Conecta, a Total Express não realizará o ressarcimento.
+As encomendas extraviadas também são comunicadas através do Portal do Cliente (Total Conecta) via e-mail sinistros@totalexpress.com.br, sendo indispensável que o embarcador libere em seu servidor o recebimento de mensagens automáticas.
+6.1 Pagamento de Ressarcimento
+O pagamento de ressarcimento será realizado através de transferência para conta bancária de titularidade do embarcador, seguindo o seguinte processo:
+
+No início de cada mês (até dia 15) será encaminhada a medição dos Sinistros (classificados pelos status Extravio, Roubo, Avaria e Sinistro por erro operacional) do mês anterior;
+Em até 7 dias corridos, o Embarcador deverá retornar o e-mail com o aceite ou a contestação da proposta de pagamento. Na falta de retorno do aceite para casos de ressarcimento abaixo de R$ 10.000,00 por grupo, o pagamento seguirá de forma automática. Os casos acima de R$ 10.000,00 ficarão pendentes aguardando aprovação do pagamento. As contestações serão tratadas de forma independente e caso as encomendas ainda exijam classificação do extravio (status Extravio, Roubo, Avaria e Sinistro por erro operacional) serão enviadas na próxima medição.
+Para as tratativas realizadas até o último dia do mês, o pagamento será realizado até o dia 20 do mês subsequente. Desde que, os dados bancários estejam cadastrados de forma correta e o Embarcador esteja adimplente.
+
+É responsabilidade do EMBARCADOR manter atualizados os dados bancários em sua titularidade para que o ressarcimento seja realizado.
+IMPORTANTE: Não é autorizado a realização de abatimento de faturas como forma de ressarcimento, mesmo de encomendas já comunicadas como sinistradas. Caso seja realizado quaisquer abatimentos os valores em aberto serão considerados como inadimplência, podendo causar o rompimento da operação.
+Considerações Finais
+As regras aqui descritas, estarão sujeitas a constantes revisões e/ou alterações a qualquer tempo, podendo ocorrer ou não durante períodos de sazonalidade.
+Este Manual de Gestão de Sinistros é parte integrante do contrato firmado para Transporte de Mercadorias.
